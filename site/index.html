@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; connect-src 'self' https://*.supabase.co; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<title>Shop</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script type="module" src="js/shop.js"></script>
+</head>
+<body>
+<header><h1 id="shop-name">Shop</h1><span class="muted" id="demo-flag"></span></header>
+<main class="layout">
+  <section>
+    <p class="msg" id="notice"></p>
+    <div class="grid" id="products"><p class="muted">Loading…</p></div>
+  </section>
+  <aside class="card" id="cart-box">
+    <h2>Basket</h2>
+    <div id="cart"></div>
+    <p class="row"><span>Total</span><span class="price" id="total">–</span></p>
+    <form id="checkout">
+      <label>Name<input name="name" required maxlength="120" autocomplete="name"></label>
+      <label>Email or phone<input name="contact" required maxlength="200" autocomplete="email"></label>
+      <label>Coupon<input name="coupon" maxlength="40" autocomplete="off"></label>
+      <button type="submit" id="pay">Pay online</button>
+      <button type="button" class="secondary" id="chat-order" hidden>Order by message</button>
+      <p class="msg" id="checkout-msg"></p>
+    </form>
+  </aside>
+</main>
+</body>
+</html>

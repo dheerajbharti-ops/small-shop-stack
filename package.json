@@ -1,0 +1,17 @@
+{
+  "name": "small-shop-stack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small business e-commerce stack: static storefront, Supabase Postgres with RLS, Stripe checkout, in-person sales, back office, alerts and encrypted backups.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node demo/server.mjs",
+    "demo:script": "node demo/run-demo.mjs",
+    "test": "node --test 'test/*.test.mjs' && python3 -m unittest discover -s test -p 'test_*.py'"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4"
+  }
+}

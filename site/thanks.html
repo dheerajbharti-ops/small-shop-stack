@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; connect-src 'self' https://*.supabase.co; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<title>Thank you</title>
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script type="module" src="js/thanks.js"></script>
+</head>
+<body>
+<header><h1 id="shop-name">Shop</h1></header>
+<main>
+  <div class="card">
+    <h2>Thank you</h2>
+    <p>Your payment is being confirmed. We will contact you about delivery.</p>
+    <p class="muted">Order reference: <span id="ref"></span></p>
+    <div id="demo" hidden>
+      <p class="muted">Local demo: nothing was charged. Play the payment provider:</p>
+      <button id="simulate">Simulate payment</button> <span id="demo-out"></span>
+    </div>
+    <p><a href="./">Back to the shop</a></p>
+  </div>
+</main>
+</body>
+</html>

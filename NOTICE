@@ -1,0 +1,18 @@
+small-shop-stack
+Copyright 2026 Dheeraj Bharti
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party code
+----------------
+No third-party code is bundled in this repository. The browser pages use no
+libraries, and the Edge Functions use only the Web platform (fetch, Web Crypto).
+
+Used at development and test time only, installed by `npm install`, not
+redistributed here:
+  - PGlite (@electric-sql/pglite), Apache License 2.0
+    https://github.com/electric-sql/pglite
+
+Services the stack talks to (not code, used under their own terms):
+  - Supabase (Postgres, Auth, Edge Functions)
+  - Stripe (hosted checkout and webhooks), if you choose it as the payment provider

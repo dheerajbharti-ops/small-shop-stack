@@ -1,0 +1,18 @@
+# Settings for the Supabase CLI. Run `supabase link` to connect a real project.
+project_id = "small-shop-stack"
+
+# None of these need a signed-in user. Checkout is public and checks its own
+# input; the payment provider and the scheduler cannot send a Supabase token,
+# so those two check their own secret instead (webhook signature, cron secret).
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.payment-webhook]
+verify_jwt = false
+
+[functions.health-check]
+verify_jwt = false
+
+# Staff logins are created by the owner (scripts/create-account.mjs), never by sign-up.
+[auth]
+enable_signup = false
