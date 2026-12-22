@@ -1,6 +1,6 @@
 // Back office. What each role sees is decided by the database, not by this
 // page: a tab a role may not use comes back empty or with an error.
-// A one-person shop uses one login (admin) and can ignore the People tab.
+// A one-person business uses one login (admin) and can ignore the People tab.
 import { rpc, money, el, requireSignIn, staffHeader } from './api.js';
 
 const app = document.getElementById('app');

@@ -1,5 +1,5 @@
 {
-  "name": "small-shop-stack",
+  "name": "one-person-ecommerce-stack",
   "version": "0.1.0",
   "private": true,
   "description": "Small business e-commerce stack: static storefront, Supabase Postgres with RLS, Stripe checkout, in-person sales, back office, alerts and encrypted backups.",

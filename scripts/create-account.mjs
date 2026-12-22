@@ -1,5 +1,5 @@
 // Create a login on your Supabase project. Run it once at setup for the
-// shop owner; that one account (role admin) is all a one-person shop needs.
+// shop owner; that one account (role admin) is all a one-person business needs.
 //
 //   node --env-file=.env.setup scripts/create-account.mjs --email you@example.com --name "You"
 //

@@ -19,7 +19,7 @@ const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/cs
 const secret = (n = 18) => randomBytes(n).toString('base64url');
 
 // By default the demo has one login, the shop owner (role admin), as a real
-// one-person shop would. Pass roles to add optional helpers (manager, staff).
+// one-person business would. Pass roles to add optional helpers (manager, staff).
 export async function startDemo({ port = 0, currency = 'USD', roles = ['admin'] } = {}) {
   const db = await freshDb();
   const keys = { service: secret(), fakeWebhook: secret(), cron: secret(32) };

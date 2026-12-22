@@ -1,5 +1,5 @@
 # Settings for the Supabase CLI. Run `supabase link` to connect a real project.
-project_id = "small-shop-stack"
+project_id = "one-person-ecommerce-stack"
 
 # None of these need a signed-in user. Checkout is public and checks its own
 # input; the payment provider and the scheduler cannot send a Supabase token,

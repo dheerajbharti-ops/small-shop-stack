@@ -1,4 +1,4 @@
-# small-shop-stack: a small business e-commerce stack
+# One-Person E-Commerce Stack: right-sized online selling for a one-person business
 
 An online store for a small business, built from a static website and one Supabase project (Postgres, Auth, Edge Functions). It covers a storefront with card payments, in-person sales from the same stock, a back office, order by message, a daily health check and encrypted backups. Plain HTML and JavaScript, no framework, no build step. A local demo and the tests run with no accounts.
 

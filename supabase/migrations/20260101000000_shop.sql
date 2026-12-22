@@ -1,4 +1,4 @@
--- small-shop-stack: the whole database in one migration.
+-- one-person-ecommerce-stack: the whole database in one migration.
 --
 -- Rules this schema follows:
 --   * Row Level Security is on for every table.
